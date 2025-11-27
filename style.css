@@ -1,0 +1,48 @@
+body{
+    background-image: url("cat.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+body h2{
+    color: white;
+    text-align: center;
+    font-size: xx-large;
+}
+
+body input{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    font-size: large;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    min-width: 90%;
+}
+
+body button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: large;
+    border-radius: 5px;
+    border: none;
+    background-color: #b7943b;
+    color: white;
+    cursor: pointer;
+    min-width: 50%;
+    justify-content: center;
+}
+
+.card{
+    background-color: rgba(130, 119, 119, 0.8);
+    padding: 100px;
+    margin:  250px auto;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    justify-content: center;
+}
